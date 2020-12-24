@@ -45,3 +45,9 @@ Using combination, permutation and Natural Language Processing, this application
 4. It would create more jobs (manufacturing jobs mainly).
 
 5. It would lead to faster advances in space exploration technology.
+
+
+## Potential Negative Impact of the AIA
+
+1. If a large proportion of profits (monetary) from the AIA go to a small proportion of people (or just 1 individual), the poverty gap would increase exponentially.
+* I believe that it and none of its inventions should be patented . All individuals should be allowed to access and use it and its output freely.
