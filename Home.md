@@ -22,7 +22,7 @@ This application seeks to optimize invention. Its input is knowledge (books, art
 In problem definition, the following may be done:
 
            1. Studying the processes and guidelines followed by various inventors and finding their similarities
-           2. Analyzing the processes used by creators in some fields (such as the Software Engineering field) and considering the details related to                computers modelling them
+           2. Analyzing the processes used by creators in some fields (such as the Software Engineering field) and considering the details related to computers modelling them
            3. Studying principles in creativity books (e.g. Applied Creativity)
 
 Using combination, permutation and Natural Language Processing, this application may be realized. Natural Language Processing would enable the application to:
