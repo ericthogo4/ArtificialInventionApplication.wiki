@@ -6,7 +6,7 @@ The capitalist economy grows significantly through invention. Invention enables 
 
 Inventions usually rely on knowledge. An invention cannot be realized until all knowledge required to create it exists. The materials needed to create computers have been on Earth for millennia. However, computers were only realized after the knowledge of their working and manufacture was created.
 
-With the recent advances in Artificial Intelligence (particularly those in Natural Language Processing (NLP), a computer may go through all books and articles ever written and ensure there aren't any inventions that can be created using this knowledge that are not in existence.
+With the recent advances in Artificial Intelligence (particularly those in Natural Language Processing (NLP)), a computer may go through all books and articles ever written and ensure there aren't any inventions that can be created using this knowledge that are not in existence.
 
 No man in the world in his lifetime can read and accurately integrate all books ever written. A computer, on the other hand, can do this much faster, much more accurately and with no tire.
 
@@ -38,11 +38,11 @@ Using combination, permutation and Natural Language Processing, this application
 * Scientists would just need to create knowledge. The AIA would automatically integrate and analyze this data for use in invention-creation.
 * If the concept discovered by Jack Kibly using existing knowledge was discovered immediately all the knowledge for its creation was available, a much earlier generation would have experienced the power of computers.
 
-2. It would greatly reduce the chances of depressions occurring in capitalist economies.
+2. It may greatly reduce the chances of depressions occurring in capitalist economies.
 
 3. It has the potential to eliminate severe poverty in the world.
 
-4. It would create more jobs (manufacturing jobs mainly).
+4. It may create more jobs.
 
 5. It would lead to faster advances in space exploration technology.
 
