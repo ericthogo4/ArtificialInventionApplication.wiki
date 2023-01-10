@@ -1,4 +1,4 @@
-# Artificial Invention Application
+# Artificial Invention Software
 
 ## Introduction
 
@@ -14,7 +14,7 @@ The human race needs to create software that optimizes global invention. In this
 
 In future, a module may be added to the software that creates knowledge (e.g. by conducting experiments)
 
-This application seeks to optimize invention. Its input is knowledge (books, articles, websites etc.). Its output is:
+This software seeks to optimize invention. Its input is knowledge (books, articles, websites etc.). Its output is:
 
            1. Descriptions of all inventions that can be created using this knowledge yet do not exist
            2. The methods of manufacture of these inventions
@@ -25,17 +25,17 @@ In problem definition, the following may be done:
            2. Analyzing the processes used by creators in some fields (such as the Software Engineering field) and considering the details related to computers modelling them
            3. Studying principles in creativity books (e.g. Applied Creativity)
 
-Using combination, permutation and Natural Language Processing, this application may be realized. Natural Language Processing would enable the application to:
+Using combination, permutation and Natural Language Processing, this software may be realized. Natural Language Processing would enable the software to:
 
            1. Understand all knowledge fed to it
            2. Create descriptions of inventions
            3. Create descriptions of methods of manufacture of these inventions
 
 
-## Benefits of the AIA
+## Benefits of the Artificial Invention Software
 
 1. It would optimize invention.
-* Scientists would just need to create knowledge. The AIA would automatically integrate and analyze this data for use in invention-creation.
+* Scientists would just need to create knowledge. The software would automatically integrate and analyze this data for use in invention-creation.
 * If the concept discovered by Jack Kibly using existing knowledge was discovered immediately all the knowledge for its creation was available, a much earlier generation would have experienced the power of computers.
 
 2. It may greatly reduce the chances of depressions occurring in capitalist economies.
@@ -47,7 +47,7 @@ Using combination, permutation and Natural Language Processing, this application
 5. It would lead to faster advances in space exploration technology.
 
 
-## Potential Negative Impact of the AIA
+## Potential Negative Impact of the Software
 
-1. If a large proportion of profits (monetary) from the AIA go to a small proportion of people (or just 1 individual), relative poverty would increase exponentially.
-* I believe that it and none of its inventions should be patented . All individuals should be allowed to access and use it and its output freely.
+1. If a large proportion of profits (monetary) from the artificial invention software go to a small proportion of people (or just 1 individual), relative poverty would increase exponentially.
+* None of its inventions should be patented . All individuals should be allowed to access and use it and its output freely.
